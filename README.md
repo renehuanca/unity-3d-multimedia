@@ -4,6 +4,8 @@
 
 Videojuego 3D hecho en Unity que aborda la problemática de la contaminación por mercurio en Bolivia.
 
+> Proyecto presentado en **OpenInfo**.
+
 ## Enlace del juego
 
 Repositorio del proyecto: [github.com/renehuanca/unity-3d-multimedia](https://github.com/renehuanca/unity-3d-multimedia)
